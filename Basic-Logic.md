@@ -1,5 +1,5 @@
 #### 1. Get data from MotionBook README.md
-I got basic data and stored in `RealmSwift`
+Get basic data and store in `RealmSwift`
 
 #### 2. Update latest data from GitHub Api
 Once a week, MotionBook will check date and update Github data(Stars, Issues, Forks) using GitHub Api.
