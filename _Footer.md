@@ -1,1 +1,1 @@
-MotionBook-Source is available under the GNU General Public License v3.0 license. See the LICENSE file for more info.
+MotionBook-Source is available under the GNU General Public License v3.0 license. See the [LICENSE](https://github.com/younatics/MotionBook-Source/blob/master/LICENSE) file for more info.
