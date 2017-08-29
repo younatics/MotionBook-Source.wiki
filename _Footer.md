@@ -1,0 +1,1 @@
+MotionBook-Source is available under the GNU General Public License v3.0 license. See the LICENSE file for more info.
