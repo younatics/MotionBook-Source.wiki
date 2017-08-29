@@ -18,7 +18,7 @@ But before you do any real work, check if there is any existing issues. Some peo
 
 # Ways you can help
 
-Help us test the latest master branch.
+Help us test the latest develop branch.
 Grab existing issues. (Checkout the project tab for todos, make sure you reply to the issue to let us know that you have started working on it.)
 
 # Code Style
