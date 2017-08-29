@@ -12,7 +12,7 @@ When filling bugs, we can best help you if you include the following:
 
 #### Before you do any work to the MotionBook, Be sure to create an issue first!!
 
-We welcome pull requests. Please make pull request in `develop` branch. By contributing to MotionBook, you agree that your contributions will be published in next version of [MotionBook](https://appsto.re/kr/8yv1hb.i). Your work is appreciated!
+We welcome pull requests. Please make pull request in `develop` branch with brief commit log (e.g. [Main] change code indent). By contributing to MotionBook, you agree that your contributions will be published in next version of [MotionBook](https://appsto.re/kr/8yv1hb.i). Your work is appreciated!
 
 But before you do any real work, check if there is any existing issues. Some people might be working on the issues already. For API changes, we need detailed discussion before continuing.
 
